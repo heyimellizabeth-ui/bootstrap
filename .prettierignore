@@ -10,3 +10,6 @@ site/src/pages/**/*.mdx
 site/src/content/**/*.mdx
 site/src/layouts/RedirectLayout.astro
 site/static
+
+# Portfolio sub-project is self-contained
+portfolio/

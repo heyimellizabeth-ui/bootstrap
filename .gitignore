@@ -43,3 +43,7 @@ Thumbs.db
 /site/node_modules
 /site/.astro
 /site/public
+
+# Portfolio sub-project
+/portfolio/node_modules/
+/portfolio/dist/

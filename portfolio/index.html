@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ellizabeth — Creative Developer</title>
+    <meta name="description" content="Creative developer building interactive things for the web. Three.js, motion, and meticulous front-ends.">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#hero">[ellizabeth]</a>
+        <nav class="nav" aria-label="Main">
+          <a href="#about">about<span class="nav-underline"></span></a>
+          <a href="#work">work<span class="nav-underline"></span></a>
+          <a href="#skills">skills<span class="nav-underline"></span></a>
+          <a href="#contact">contact<span class="nav-underline"></span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <canvas id="hero-canvas" aria-hidden="true"></canvas>
+        <div class="container hero-inner">
+          <p class="badge" data-hero="badge"><span class="badge-dot"></span>available for work</p>
+          <h1 class="hero-title" data-hero="title">Creative developer building interactive things for the web.</h1>
+          <p class="hero-sub" data-hero="sub">Three.js, motion, and meticulous front-ends.</p>
+          <p class="scroll-hint" data-hero="hint" aria-hidden="true">scroll ↓</p>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container section-grid">
+          <h2 class="section-label" data-reveal><span class="accent">01</span> — ABOUT</h2>
+          <div class="section-body" id="about-body"></div>
+        </div>
+      </section>
+
+      <section id="work" class="section">
+        <div class="container section-grid">
+          <h2 class="section-label" data-reveal><span class="accent">02</span> — SELECTED WORK</h2>
+          <div class="section-body">
+            <div class="work-grid" id="work-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container section-grid">
+          <h2 class="section-label" data-reveal><span class="accent">03</span> — SKILLS</h2>
+          <div class="section-body">
+            <ul class="skills-list" id="skills-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container section-grid">
+          <h2 class="section-label" data-reveal><span class="accent">04</span> — CONTACT</h2>
+          <div class="section-body">
+            <a class="contact-link" id="contact-link" href="mailto:heyimellizabeth@gmail.com" data-reveal>
+              <span class="contact-text">LET'S TALK</span> <span class="arrow">→</span>
+            </a>
+            <nav class="socials" id="socials" aria-label="Social links" data-reveal></nav>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 Ellizabeth</p>
+        <p>Built with <a href="https://animejs.com" rel="noopener">anime.js</a> + <a href="https://threejs.org" rel="noopener">three.js</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
